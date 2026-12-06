@@ -289,7 +289,11 @@ const params = new URLSearchParams(window.location.search);
 // หน้าสแกนจะขึ้น "แอปนี้ยังไม่อยู่ในรายการที่อนุญาต: https://..." ให้คัดลอกค่านั้นมาใส่
 // ควรเก็บค่าจากหลายบัญชี/หลายเครื่อง ถ้าได้ค่าไม่เหมือนกัน ให้ใส่ทุกค่า (บรรทัดละค่า)
 const ALLOWED_OPENER_ORIGINS = [
-  'https://n-i6whwtl66mbxnm6niszgqbfj3jqkcakgnkluvsi-0lu-script.googleusercontent.com'
+  'https://n-i6whwtl66mbxnm6niszgqbfj3jqkcakgnkluvsi-0lu-script.googleusercontent.com', // Menu
+  'https://n-xuvlza2osjqr6wp3gli5jy527xg6v2snkzhspqi-0lu-script.googleusercontent.com', // PM
+  'https://n-zxehwbxrvu3bqxczfksc4p6jxlg6v2snkzhspqi-0lu-script.googleusercontent.com', // CW
+  'https://n-2qam4k6eygoejrkd4iiw24k5p5qkcakgnkluvsi-0lu-script.googleusercontent.com', // BD
+  'https://n-cbohqbxpt5r4d4234lepdkglclg6v2snkzhspqi-0lu-script.googleusercontent.com', // Mat
 ];
 
 function isAllowedOpenerOrigin(origin) {
